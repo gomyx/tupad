@@ -1,8 +1,8 @@
 # tupad
 
-tupad handles range fix for version strings with no configuration and no third-party packages.
+With a default limit of 1760 findings, tupad is a command-line program that checks its input and prints one line per problem.
 
-tupad - range fix for version strings, in TypeScript
+A second pass counts odd encodings without a network, and a config entry counts mixed tabs on the first pass. The parser limits large inputs in quiet mode, and the report records long lines under a size limit.
 
 
 ## Documentation
